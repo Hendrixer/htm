@@ -1,0 +1,19 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "htmwellness",
+  "account_id": "bffe2ece13f2d55b3762251e1d4d312e",
+  "compatibility_date": "2026-11-29",
+  "assets": {
+    "directory": "./public"
+  },
+  "routes": [
+    {
+      "pattern": "htmwellness.com",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.htmwellness.com",
+      "custom_domain": true
+    }
+  ]
+}
