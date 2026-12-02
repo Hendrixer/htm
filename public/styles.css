@@ -26,7 +26,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--fg);
-  font-family: 'Manrope', system-ui, -apple-system, sans-serif;
+  font-family: var(--preview-font, 'Manrope', system-ui, -apple-system, sans-serif);
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
 }
@@ -80,7 +80,7 @@ a {
 }
 
 .brand {
-  font-family: 'Cinzel', serif;
+  font-family: var(--preview-font, 'Cinzel', serif);
   font-size: 15px;
   letter-spacing: 0.24em;
   text-decoration: none;
@@ -164,7 +164,7 @@ a {
 
 .eyebrow {
   display: inline-block;
-  font-family: 'Cinzel', serif;
+  font-family: var(--preview-font, 'Cinzel', serif);
   font-size: 10.5px;
   letter-spacing: 0.26em;
   text-transform: uppercase;
@@ -176,7 +176,7 @@ a {
 }
 
 .hero-title {
-  font-family: 'Bodoni Moda', serif;
+  font-family: var(--preview-font, 'Bodoni Moda', serif);
   font-size: clamp(40px, 6vw, 62px);
   font-weight: 400;
   line-height: 1.02;
@@ -271,7 +271,7 @@ a {
 }
 
 .kicker {
-  font-family: 'Cinzel', serif;
+  font-family: var(--preview-font, 'Cinzel', serif);
   font-size: 10.5px;
   letter-spacing: 0.28em;
   text-transform: uppercase;
@@ -280,7 +280,7 @@ a {
 }
 
 .section-title {
-  font-family: 'Bodoni Moda', serif;
+  font-family: var(--preview-font, 'Bodoni Moda', serif);
   font-size: clamp(28px, 4vw, 38px);
   font-weight: 400;
   line-height: 1.1;
@@ -343,14 +343,14 @@ a {
 }
 
 .svc-roman {
-  font-family: 'Cinzel', serif;
+  font-family: var(--preview-font, 'Cinzel', serif);
   font-size: 11px;
   letter-spacing: 0.24em;
   color: var(--accent);
 }
 
 .svc-name {
-  font-family: 'Bodoni Moda', serif;
+  font-family: var(--preview-font, 'Bodoni Moda', serif);
   font-style: italic;
   font-size: 30px;
   font-weight: 400;
@@ -530,14 +530,14 @@ a {
 }
 
 .bring-num {
-  font-family: 'Cinzel', serif;
+  font-family: var(--preview-font, 'Cinzel', serif);
   font-size: 11px;
   letter-spacing: 0.2em;
   color: var(--accent);
 }
 
 .bring-item h3 {
-  font-family: 'Bodoni Moda', serif;
+  font-family: var(--preview-font, 'Bodoni Moda', serif);
   font-size: 20px;
   font-weight: 400;
   margin: 8px 0 6px;
@@ -569,7 +569,7 @@ a {
 }
 
 .footer-title {
-  font-family: 'Bodoni Moda', serif;
+  font-family: var(--preview-font, 'Bodoni Moda', serif);
   font-size: clamp(24px, 3.5vw, 32px);
   font-weight: 400;
   margin: 0 0 6px;
@@ -588,7 +588,7 @@ a {
 }
 
 .footer-phone {
-  font-family: 'Bodoni Moda', serif;
+  font-family: var(--preview-font, 'Bodoni Moda', serif);
   font-size: clamp(26px, 4vw, 34px);
   color: var(--footer-accent);
   text-decoration: none;

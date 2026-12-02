@@ -14,6 +14,14 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Cinzel:wght@400;500&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,200..800;1,200..800&amp;family=Inter:ital,wght@0,100..900;1,100..900&amp;display=swap">
+<style>
+.font-preview { position: fixed; z-index: 9999; bottom: 12px; right: 12px; max-width: calc(100vw - 24px); background: #fff; color: #242424; padding: 10px 12px; border: 1px solid #777; border-radius: 8px; font: 14px system-ui, sans-serif; box-shadow: 0 2px 12px #0003; }
+.font-preview select { font: inherit; max-width: 100%; }
+html[data-font="atkinson"] { --preview-font: "Atkinson Hyperlegible Next", sans-serif; }
+html[data-font="inter"] { --preview-font: "Inter", sans-serif; }
+html[data-font] svg g[font-family] { font-family: var(--preview-font); }
+</style>
 </head>
 <body>
   <!-- Sticky Header -->
@@ -258,5 +266,21 @@
   </div>
 
   <script src="/script.js"></script>
+<label class="font-preview">Preview font
+  <select id="preview-font">
+    <option value="atkinson">Atkinson Hyperlegible Next</option>
+    <option value="inter">Inter</option>
+    <option value="">Original fonts</option>
+  </select>
+</label>
+<script>
+const fontPicker = document.getElementById('preview-font');
+function updateFont() {
+  if (fontPicker.value) document.documentElement.dataset.font = fontPicker.value;
+  else delete document.documentElement.dataset.font;
+}
+fontPicker.addEventListener('change', updateFont);
+updateFont();
+</script>
 </body>
 </html>
